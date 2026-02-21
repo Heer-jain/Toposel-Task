@@ -1,0 +1,166 @@
+/*
+Theme Name: Toposel Theme
+Version: 1.0.0
+Author: Heer Jain
+*/
+
+body {
+  margin: 0;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mobile-container {
+    max-width: 400px;
+    margin: auto;
+}
+
+.announcement {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 2px 8px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+.announcement_button {
+    display: inline-block;
+    background: black;
+    color: white;
+    text-decoration: underline;
+    
+}
+
+.announcement a{
+    text-decoration-line: underline;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items:baseline;
+    padding: 12px 16px;
+    margin-bottom: 0px;
+}
+
+.left,
+.right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    background-color: rgb(241, 239, 239);
+    padding-left: 10px;
+    padding-right: 8px;
+}
+
+.hero_img {
+    width: 100%;
+    display: block;
+}
+
+.hero h1 {
+    font-weight: 900;
+    font-size: 40px;
+}
+
+.hero_button {
+    margin: auto;
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    width: 90%;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.features {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.features div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.features p {
+    margin: 0;
+}
+
+.value {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.brands {
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 8px;
+}
+
+.brands img {
+    height: 35px;
+}
+
+.new_arrivals {
+    padding: 20px;
+    text-align: center;
+    font-size: large;
+    text-decoration: none;
+}
+
+.products {
+    display: flex;
+    gap: 2px;
+}
+
+.product_card {
+    width: 50%;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.product_card a {
+    text-decoration: none;
+    color: black;
+}
+
+.product_image img {
+    width: 160px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.product_card h3 {
+    font-size: 12px;
+    margin: 10px 0 5px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+}
